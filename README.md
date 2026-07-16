@@ -1,5 +1,3 @@
-# Hi, I'm Tammam 👋
-
 Software engineer with 3 years of experience building web applications and automating QA workflows.
 I work across the full stack — React, Next.js, Node.js, and Python — with a focus on government
 websites and civic data scraping.
